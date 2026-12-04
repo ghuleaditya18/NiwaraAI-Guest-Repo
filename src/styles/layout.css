@@ -1,0 +1,180 @@
+/* Main Page Layout */
+
+.page-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+
+/* Common Container */
+
+.page-container {
+    width: min(100%, 1200px);
+    margin-inline: auto;
+    padding-inline: var(--space-4);
+}
+
+
+/* Header */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+
+    padding-block: var(--space-4);
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* Brand */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.brand-mark {
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid #dddddd;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+
+/* Navigation */
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.site-nav button {
+    border: none;
+    background: transparent;
+    padding: var(--space-2) var(--space-3);
+    cursor: pointer;
+}
+
+
+/* Main Content */
+
+.main-content {
+    display: grid;
+    gap: var(--space-7);
+
+    padding-block: var(--space-7);
+}
+
+
+/* Welcome Section */
+
+.welcome-section {
+    display: grid;
+    gap: var(--space-3);
+}
+
+.welcome-section h1 {
+    font-size: 32px;
+}
+
+
+/* Section Headings */
+
+.section-heading {
+    display: grid;
+    gap: var(--space-2);
+}
+
+
+/* Quick Information Cards */
+
+.quick-info-section {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+
+    gap: var(--space-4);
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+
+    padding: var(--space-5);
+
+    border: 1px solid #dddddd;
+}
+
+
+/* Ask Niwara */
+
+.ask-section {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.ask-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.ask-form label {
+    width: 100%;
+}
+
+.ask-form input {
+    flex: 1;
+    min-width: 0;
+    padding: var(--space-3);
+
+    border: 1px solid #cccccc;
+}
+
+.ask-form button {
+    padding: var(--space-3) var(--space-5);
+    flex-shrink: 0;
+
+    border: 1px solid #cccccc;
+    cursor: pointer;
+}
+
+
+/* Footer */
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+
+    padding-block: var(--space-5);
+
+    border-top: 1px solid #e5e5e5;
+}

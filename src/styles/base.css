@@ -1,0 +1,40 @@
+/* Global Box Model */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Basic Body Styling */
+
+body {
+    margin: 0;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+/* Remove Default Element Margins */
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Form Elements */
+
+button,
+input {
+    font: inherit;
+}
