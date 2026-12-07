@@ -1,11 +1,94 @@
 :root {
-    /* Spacing System */
+
+    /* =================================
+       SPACING SYSTEM
+    ================================= */
 
     --space-1: 4px;
     --space-2: 8px;
     --space-3: 12px;
     --space-4: 16px;
-    --space-5: 24px;
-    --space-6: 32px;
-    --space-7: 48px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-7: 32px;
+
+
+    /* =================================
+       COLOUR SYSTEM (APPROVED PALETTE)
+    ================================= */
+
+    /* Primary Navy */
+
+    --color-primary: #0A102A;
+    --color-primary-hover: #151F47;
+    --color-primary-soft: rgba(10, 16, 42, 0.06);
+
+
+    /* Gold Accent */
+
+    --color-secondary: #EDC173;
+    --color-secondary-hover: #F5D28F;
+    --color-accent: #EDC173;
+    --color-accent-soft: #FFF4DE;
+    --color-accent-border: rgba(237, 193, 115, 0.55);
+
+
+    /* Backgrounds & Surfaces */
+
+    --color-background: #F6F5F1;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F6F5F1;
+
+
+    /* Text */
+
+    --color-text: #181B25;
+    --color-text-muted: #626A78;
+
+
+    /* Borders */
+
+    --color-border: #E6E3DA;
+
+
+    /* =================================
+       TYPOGRAPHY SYSTEM
+    ================================= */
+
+    --font-heading: Inter, "Segoe UI", Arial, sans-serif;
+    --font-body: Inter, "Segoe UI", Arial, sans-serif;
+
+    --font-size-small: 13px;
+    --font-size-body: 14px;
+    --font-size-card: 16px;
+    --font-size-section: clamp(19px, 2vw, 22px);
+    --font-size-page: clamp(24px, 2.6vw, 28px);
+
+
+    /* =================================
+       BORDER RADIUS
+    ================================= */
+
+    --radius-small: 8px;
+    --radius-medium: 12px;
+    --radius-large: 16px;
+
+
+    /* =================================
+       SHADOWS & MOTION
+    ================================= */
+
+    --shadow-card:
+        0 1px 2px rgba(10, 16, 42, 0.04),
+        0 6px 16px rgba(10, 16, 42, 0.045);
+
+    --shadow-hover:
+        0 6px 14px rgba(10, 16, 42, 0.07),
+        0 14px 28px rgba(10, 16, 42, 0.09);
+
+    --shadow-button:
+        0 4px 12px rgba(10, 16, 42, 0.16);
+
+    --transition-smooth: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+
 }
