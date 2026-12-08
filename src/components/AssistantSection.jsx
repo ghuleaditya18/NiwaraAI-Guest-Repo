@@ -1,10 +1,24 @@
+import { useState } from 'react';
+
 const SUGGESTED_QUESTIONS = [
-    'Breakfast timings',
-    'Wi-Fi information',
-    'Hotel services',
+    'What time is breakfast?',
+    'Is Wi-Fi available?',
+    'Can I get an extra towel?',
 ];
 
-function AssistantSection() {
+function AssistantSection({ onAskInChat }) {
+    const [quickQuestion, setQuickQuestion] = useState('');
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+        const trimmed = quickQuestion.trim();
+        if (!trimmed) {
+            return;
+        }
+        onAskInChat(trimmed);
+        setQuickQuestion('');
+    };
+
     return (
         <section
             className="dashboard-section"
@@ -36,7 +50,7 @@ function AssistantSection() {
                     </div>
                 </div>
 
-                <form className="assistant-form" action="#ask-niwara">
+                <form className="assistant-form" onSubmit={handleSubmit}>
                     <label htmlFor="guest-question" className="assistant-input-label">
                         Your question
                     </label>
@@ -47,6 +61,8 @@ function AssistantSection() {
                             name="guestQuestion"
                             className="assistant-input"
                             placeholder="Ask anything about your stay..."
+                            value={quickQuestion}
+                            onChange={(event) => setQuickQuestion(event.target.value)}
                         />
                         <button type="submit" className="assistant-button">
                             <span>Send Question</span>
@@ -58,19 +74,16 @@ function AssistantSection() {
                 <ul className="assistant-suggestions" aria-label="Suggested guest questions">
                     {SUGGESTED_QUESTIONS.map((topic) => (
                         <li key={topic}>
-                            <button type="button" className="suggestion-chip">
+                            <button
+                                type="button"
+                                className="suggestion-chip"
+                                onClick={() => onAskInChat(topic)}
+                            >
                                 {topic}
                             </button>
                         </li>
                     ))}
                 </ul>
-
-                <div className="assistant-card-footer">
-                    <a href="#overview" className="footer-contact">
-                        <span>Back to Overview</span>
-                        <span aria-hidden="true">↑</span>
-                    </a>
-                </div>
             </div>
         </section>
     );
