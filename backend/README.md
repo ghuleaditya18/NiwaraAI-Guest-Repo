@@ -42,6 +42,13 @@ backend/
       gemini_provider.py
       openai_provider.py
       run.py
+    llm/
+      __init__.py
+      base.py
+      gemini_provider.py
+      generation_service.py
+      prompt_templates.py
+      run.py
     services/
       assistant_service.py
       document_processing_service.py
@@ -57,6 +64,7 @@ backend/
     test_chunking_and_processing.py
     test_database_errors.py
     test_embeddings.py
+    test_llm.py
     test_retrieval.py
   .env.example
   alembic.ini
@@ -106,13 +114,20 @@ python -m app.embeddings.run
 python -m app.embeddings.run --search "When can guests have their morning meal?"
 ```
 
-5. Start the FastAPI server:
+6. Verify Gemini grounded LLM generation via CLI (`Phase 5`):
+
+```powershell
+python -m app.llm.run --smoke-test
+python -m app.llm.run --query "When can I have my morning meal?"
+```
+
+7. Start the FastAPI server:
 
 ```powershell
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-6. Run backend tests:
+8. Run backend tests:
 
 ```powershell
 pytest -v

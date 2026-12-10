@@ -40,6 +40,21 @@ class Settings(BaseSettings):
     retrieval_min_similarity: float = Field(
         default=0.72, alias="RETRIEVAL_MIN_SIMILARITY", ge=0.0, le=1.0
     )
+    gemini_generation_model: str = Field(
+        default="gemini-3.8-flash", alias="GEMINI_GENERATION_MODEL"
+    )
+    gemini_generation_temperature: float = Field(
+        default=0.2, alias="GEMINI_GENERATION_TEMPERATURE", ge=0.0, le=2.0
+    )
+    gemini_generation_max_output_tokens: int = Field(
+        default=512, alias="GEMINI_GENERATION_MAX_OUTPUT_TOKENS", ge=32, le=8192
+    )
+    llm_timeout_seconds: float = Field(
+        default=30.0, alias="LLM_TIMEOUT_SECONDS", gt=0
+    )
+    llm_max_context_chars: int = Field(
+        default=4000, alias="LLM_MAX_CONTEXT_CHARS", ge=200, le=50000
+    )
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),
