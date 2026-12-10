@@ -1,30 +1,29 @@
 {
-  "notice": "SAMPLE DATA ONLY — Illustrative placeholder entries for Day 3 RAG learning exercises, not verified live hotel policy.",
   "facts": [
     {
       "id": "breakfast",
       "category": "Dining",
-      "text": "SAMPLE DATA: Breakfast is served from 7:00 AM to 10:00 AM."
+      "text": "Breakfast is served from 7:00 AM to 10:00 AM."
     },
     {
       "id": "checkin",
       "category": "Arrival",
-      "text": "SAMPLE DATA: Standard check-in time begins at 2:00 PM."
+      "text": "Standard check-in time begins at 2:00 PM."
     },
     {
       "id": "checkout",
       "category": "Departure",
-      "text": "SAMPLE DATA: Standard check-out time is 11:00 AM."
+      "text": "Standard check-out time is 11:00 AM."
     },
     {
       "id": "wifi",
       "category": "Connectivity",
-      "text": "SAMPLE DATA: Complimentary Wi-Fi is available in guest rooms."
+      "text": "Complimentary Wi-Fi is available in guest rooms."
     },
     {
       "id": "reception",
       "category": "Front Desk",
-      "text": "SAMPLE DATA: Reception is available 24/7 for guest assistance."
+      "text": "Reception is available 24/7 for guest assistance."
     }
   ]
 }
